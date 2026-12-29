@@ -1,3 +1,19 @@
+# Aproxima
+
+**EN — Accessible pregnancy booklet for visually impaired readers (Brazil).** Inclusive
+digital-health platform that adapts Brazil's *Caderneta da Gestante* (pregnancy booklet)
+for accessible reading, aimed at visually impaired pregnant people and health
+professionals. Built with Next.js/TypeScript; accessibility is the core requirement
+(WCAG-oriented, see docs below). Status: public archive of the UFN project — last
+repository update recorded in January 2026, not under active development here.
+Run locally: `npm install && npm run dev`. License: MIT (see `LICENSE`, © Universidade
+Franciscana — Projeto Aproxima).
+
+**PT — Caderneta da Gestante acessível para deficientes visuais.** Plataforma de saúde
+inclusiva da UFN; status: arquivo público, sem desenvolvimento ativo aqui. Detalhes abaixo.
+
+---
+
 <div align="center">
   <img src="public/favicon.png" alt="Aproxima Logo" width="120" height="120" style="border-radius: 20px;">
   
