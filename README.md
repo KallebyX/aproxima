@@ -4,13 +4,13 @@
 digital-health platform that adapts Brazil's *Caderneta da Gestante* (pregnancy booklet)
 for accessible reading, aimed at visually impaired pregnant people and health
 professionals. Built with Next.js/TypeScript; accessibility is the core requirement
-(WCAG-oriented, see docs below). Status: public archive of the UFN project — last
-repository update recorded in January 2026, not under active development here.
+(WCAG-oriented, see docs below). Status: maintained in its UFN institutional context
+(last commit before this README refresh: November 2026).
 Run locally: `npm install && npm run dev`. License: MIT (see `LICENSE`, © Universidade
 Franciscana — Projeto Aproxima).
 
 **PT — Caderneta da Gestante acessível para deficientes visuais.** Plataforma de saúde
-inclusiva da UFN; status: arquivo público, sem desenvolvimento ativo aqui. Detalhes abaixo.
+inclusiva da UFN; status: mantido no contexto institucional da UFN. Detalhes abaixo.
 
 ---
 
